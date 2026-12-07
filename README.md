@@ -87,9 +87,18 @@ on 22 November 2026** and remains frozen. Its OFF snapshot was retrieved on
 and operational website are completed deliverables within the ongoing workstream.
 
 Reproduction starts from the released governed data and locked observations.
-The release's declared-input replay and public download verification passed;
-a fresh dependency installation was not certified. The full historical OCR/LLM
-archive is outside v1.0.0's published scope.
+The v1.0.0 declared-input replay and public download verification passed.
+The published [v1.1.0 evidence supplement](https://github.com/julialenc/food-beverage-positioning-radar/releases/tag/v1.1.0)
+adds retained OCR/LLM evidence and offline replay inputs. Its 34/34 local isolated
+checks passed; public download verification completed on 4 December 2026,
+covering all 13 archive parts, 16,005 archived files and 364 tagged-source files.
+[Download verification report](https://github.com/julialenc/food-beverage-positioning-radar/releases/download/v1.1.0/DOWNLOAD_VERIFICATION.json).
+
+**Evidence gap:** 35 historical assessments retain saved OCR, extracted results
+and provenance, but lack retained original images and raw model-response
+envelopes. Their full image-to-response chain cannot be reconstructed. Fresh
+dependency installation was not certified; the download check did not repeat
+the analytical replay. The frozen v1.0.0 package remains unchanged.
 
 [Segmentation methodology](presentations/segmentation/SEGMENTATION.md) ·
 [Accepted findings and research audit](presentations/segmentation/first_run/03_lenses/AUDIT_v1.md) ·
